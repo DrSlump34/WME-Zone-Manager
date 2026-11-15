@@ -9,15 +9,15 @@
 // @name:he      WME Zone Manager
 // @icon         data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyNCcgaGVpZ2h0PScyNCcgdmlld0JveD0nMCAwIDI0IDI0Jz48cGF0aCBkPSdNNC41IDggTDExIDMuNSBMMTkuNSA2LjUgTDIwLjUgMTUgTDEzIDIwLjUgTDQgMTcgWicgZmlsbD0nI2ZiOGMwMCcgc3Ryb2tlPScjZTY1MTAwJyBzdHJva2Utd2lkdGg9JzEuNCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzQ1NWE2NCcgc3Ryb2tlLXdpZHRoPScxLjYnPjxjaXJjbGUgY3g9JzQuNScgY3k9JzgnIHI9JzIuMScvPjxjaXJjbGUgY3g9JzExJyBjeT0nMy41JyByPScyLjEnLz48Y2lyY2xlIGN4PScxOS41JyBjeT0nNi41JyByPScyLjEnLz48Y2lyY2xlIGN4PScyMC41JyBjeT0nMTUnIHI9JzIuMScvPjxjaXJjbGUgY3g9JzEzJyBjeT0nMjAuNScgcj0nMi4xJy8+PGNpcmNsZSBjeD0nNCcgY3k9JzE3JyByPScyLjEnLz48L2c+PC9zdmc+
 // @namespace    https://github.com/DrSlump34
-// @version      2.42.01
-// @description  Administrative boundaries on the WME map, zones built from several areas or drawn by hand, widened by a few km, and exported (WKT ready for the Waze area request form, GeoJSON, KML, GPX, CSV, POLY).
-// @description:fr Découpage administratif sur la carte WME, zones composées de plusieurs entités ou tracées à la main, élargies de quelques km, et exportées (WKT prêt pour le formulaire de demande de zone, GeoJSON, KML, GPX, CSV, POLY).
-// @description:de Verwaltungsgrenzen auf der WME-Karte, Zonen aus mehreren Gebieten oder von Hand gezeichnet, um einige km erweitert und exportiert (WKT fertig für das Waze-Antragsformular, GeoJSON, KML, GPX, CSV, POLY).
-// @description:es Límites administrativos en el mapa de WME, zonas compuestas de varias entidades o dibujadas a mano, ampliadas unos km y exportadas (WKT listo para el formulario de solicitud de zona, GeoJSON, KML, GPX, CSV, POLY).
-// @description:it Confini amministrativi sulla mappa di WME, zone composte da più enti o disegnate a mano, allargate di qualche km ed esportate (WKT pronto per il modulo di richiesta zona, GeoJSON, KML, GPX, CSV, POLY).
-// @description:pt-BR Limites administrativos no mapa do WME, zonas compostas de várias entidades ou desenhadas à mão, ampliadas em alguns km e exportadas (WKT pronto para o formulário de solicitação de área, GeoJSON, KML, GPX, CSV, POLY).
-// @description:pt Limites administrativos no mapa do WME, zonas compostas por várias entidades ou desenhadas à mão, alargadas alguns km e exportadas (WKT pronto para o formulário de pedido de área, GeoJSON, KML, GPX, CSV, POLY).
-// @description:he גבולות מנהליים על מפת WME, אזורים המורכבים מכמה יחידות או משורטטים ביד, מורחבים בכמה ק״מ ומיוצאים (WKT מוכן לטופס בקשת האזור, GeoJSON, KML, GPX, CSV, POLY).
+// @version      2.42.03
+// @description  Administrative boundaries on the WME map, zones built from several areas or drawn by hand, widened by a few km, and exported (WKT ready for the Waze area request form, GeoJSON, KML, GPX, CSV, POLY), and a register of zone managers kept in your community's private Champs category on Discuss.
+// @description:fr Découpage administratif sur la carte WME, zones composées de plusieurs entités ou tracées à la main, élargies de quelques km, et exportées (WKT prêt pour le formulaire de demande de zone, GeoJSON, KML, GPX, CSV, POLY), et un registre des gestionnaires de zones tenu dans la catégorie Discuss privée des Champs de votre communauté.
+// @description:de Verwaltungsgrenzen auf der WME-Karte, Zonen aus mehreren Gebieten oder von Hand gezeichnet, um einige km erweitert und exportiert (WKT fertig für das Waze-Antragsformular, GeoJSON, KML, GPX, CSV, POLY), dazu ein Register der Zonenverwalter in der privaten Discuss-Kategorie der Champs Ihrer Community.
+// @description:es Límites administrativos en el mapa de WME, zonas compuestas de varias entidades o dibujadas a mano, ampliadas unos km y exportadas (WKT listo para el formulario de solicitud de zona, GeoJSON, KML, GPX, CSV, POLY), y un registro de los gestores de zonas guardado en la categoría privada de Discuss de los Champs de su comunidad.
+// @description:it Confini amministrativi sulla mappa di WME, zone composte da più enti o disegnate a mano, allargate di qualche km ed esportate (WKT pronto per il modulo di richiesta zona, GeoJSON, KML, GPX, CSV, POLY), e un registro dei gestori di zona tenuto nella categoria privata Discuss dei Champs della tua comunità.
+// @description:pt-BR Limites administrativos no mapa do WME, zonas compostas de várias entidades ou desenhadas à mão, ampliadas em alguns km e exportadas (WKT pronto para o formulário de solicitação de área, GeoJSON, KML, GPX, CSV, POLY), e um registro dos gestores de áreas mantido na categoria privada do Discuss dos Champs da sua comunidade.
+// @description:pt Limites administrativos no mapa do WME, zonas compostas por várias entidades ou desenhadas à mão, alargadas alguns km e exportadas (WKT pronto para o formulário de pedido de área, GeoJSON, KML, GPX, CSV, POLY), e um registo dos gestores de áreas mantido na categoria privada do Discuss dos Champs da sua comunidade.
+// @description:he גבולות מנהליים על מפת WME, אזורים המורכבים מכמה יחידות או משורטטים ביד, מורחבים בכמה ק״מ ומיוצאים (WKT מוכן לטופס בקשת האזור, GeoJSON, KML, GPX, CSV, POLY), ומרשם של מנהלי האזורים הנשמר בקטגוריה הפרטית של ה־Champs בקהילה שלכם ב־Discuss.
 // @author       DrSlump34
 // @copyright    DrSlump34 2026
 // @license      MIT
@@ -154,7 +154,12 @@
     const isRTL = () => _lang === 'he';
     const detectLang = () => {
         try {
-            const l = (pw.W?.userscripts?.state?.locale || document.documentElement.lang || navigator.language || 'en').toLowerCase();
+            // Langue de WME : le préfixe de l'adresse (/fr/editor), sinon l'attribut lang de la page. `W`, qui la portait
+            // aussi, disparaît de WME le 24/11/2026 ; sdk.Settings.getLocale() est asynchrone, et cette détection sert
+            // dès la construction du panneau.
+            const chemin = typeof location !== 'undefined' ? location.pathname : '';
+            const pre = (chemin.match(/^\/([a-z]{2}(?:-[A-Za-z]{2})?)\//) || [])[1];
+            const l = (pre || document.documentElement.lang || navigator.language || 'en').toLowerCase();
             if (l.startsWith('pt')) return l.includes('br') ? 'pt-BR' : 'pt-PT';
             if (l.startsWith('he') || l.startsWith('iw')) return 'he';
             return LANGS.map(x => x.code).find(c => !c.includes('-') && l.startsWith(c)) || 'en';
@@ -176,6 +181,8 @@
             helpExpB: '« Copier pour le formulaire Waze » met dans le presse-papiers un WKT simplifié juste assez pour passer sous la limite : au-delà de 20 000 caractères, le courriel reçu par les approbateurs de Waze coupe le polygone. Les autres formats (WKT, GeoJSON, KML, GPX, CSV, POLY) se téléchargent ou se copient tels quels.',
             helpSrcT: 'Sources et licences',
             helpSrcB: 'France : IGN, Admin Express COG, Licence Ouverte 2.0 (Etalab), rappelée dans chaque export. WZM affiche des contours pour gérer des zones : il n’ajoute rien à la carte de Waze.',
+            helpNetT: 'Ce qui part du navigateur',
+            helpNetB: 'Au démarrage, WZM lit version-min.json sur GitHub (raw.githubusercontent.com, dépôt DrSlump34/WME-Zone-Manager) : une simple lecture, qui n’envoie rien d’autre que la requête ; si cette version est retirée ou son code modifié, le script ne démarre pas et le dit. Les contours viennent des services officiels cités ci-dessus, interrogés avec l’emprise de la carte, ou le nom ou le code cherché. France : quand un morceau de la zone d’un éditeur ne tombe dans aucun département (petite île), son contour simplifié est envoyé à l’IGN (Géoplateforme, Admin Express COG, Licence Ouverte 2.0), sans pseudo, pour connaître son département. Le registre se lit et s’écrit sur Discuss, et les zones se lisent chez Waze, avec votre session. « Courriel de retrait dans Gmail » ouvre une fenêtre de rédaction Gmail pré-remplie (destinataire, objet, texte avec pseudos et zones, passés dans l’adresse de mail.google.com) : rien ne part tant que vous ne cliquez pas sur Envoyer. Aucun serveur de l’auteur ne reçoit quoi que ce soit.',
             sbSafe: 'Ne modifie jamais la carte : WZM affiche, compose et exporte.',
             tipFab: 'Atelier de zones', collapse: 'Replier', expand: 'Déplier', close: 'Fermer',
             winIntro: 'Composez une zone à partir du découpage officiel ou d’un tracé, puis copiez-la pour le formulaire de demande de zone, ou exportez-la.',
@@ -204,6 +211,7 @@
             fetchFull: n => 'Contours précis : ' + n + ' entité(s) à télécharger…', errCalc: m => 'Calcul impossible : ' + m,
             reserved: 'Réservé aux éditeurs L6, aux Local Champs, aux Global Champs et aux Country Coordinators.', reservedWhy: n => 'Votre profil : ' + n + ', sans rôle de Champ ni de coordinateur.',
             reservedNet: 'Impossible de lire vos rôles sur le forum Discuss pour l’instant.',
+            reservedRank: 'Votre niveau n’a pas encore pu être lu dans WME (profil pas encore chargé) : réessayez dans quelques secondes.',
             tabZones: 'Zones',
             tabGest: 'Gestionnaires',
             secRegistry: 'Registre des gestionnaires',
@@ -808,6 +816,8 @@
             helpExpB: '“Copy for the Waze form” puts on the clipboard a WKT simplified just enough to fit under the limit: beyond 20,000 characters, the email Waze approvers receive cuts the polygon. The other formats (WKT, GeoJSON, KML, GPX, CSV, POLY) are downloaded or copied as they are.',
             helpSrcT: 'Sources and licences',
             helpSrcB: 'France: IGN, Admin Express COG, Licence Ouverte 2.0 (Etalab), repeated in every export. WZM shows outlines to manage zones: it adds nothing to the Waze map.',
+            helpNetT: 'What leaves your browser',
+            helpNetB: 'At startup, WZM reads version-min.json on GitHub (raw.githubusercontent.com, repository DrSlump34/WME-Zone-Manager): a plain read that sends nothing but the request; if this version is withdrawn or its code modified, the script does not start and says so. Outlines come from the official services listed above, queried with the map extent, or the name or code searched. France: when a piece of an editor’s area falls in no département (small island), its simplified outline is sent to IGN (Géoplateforme, Admin Express COG, Licence Ouverte 2.0), without any username, to find its département. The registry is read and written on Discuss, and areas are read from Waze, with your session. “Removal email in Gmail” opens a pre-filled Gmail compose window (recipient, subject, text with usernames and areas, carried in the mail.google.com address): nothing is sent until you click Send. No server of the author receives anything.',
             sbSafe: 'Never changes the map: WZM shows, combines and exports.',
             tipFab: 'Zone workshop', collapse: 'Collapse', expand: 'Expand', close: 'Close',
             winIntro: 'Build a zone from official boundaries or a drawing, then copy it for the area request form, or export it.',
@@ -836,6 +846,7 @@
             fetchFull: n => 'Accurate outlines: downloading ' + n + ' area(s)…', errCalc: m => 'Computation failed: ' + m,
             reserved: 'Reserved for L6 editors, Local Champs, Global Champs and Country Coordinators.', reservedWhy: n => 'Your profile: ' + n + ', with no Champ or coordinator role.',
             reservedNet: 'Your roles cannot be read on the Discuss forum right now.',
+            reservedRank: 'Your level could not be read from WME yet (profile not loaded): retry in a few seconds.',
             tabZones: 'Zones',
             tabGest: 'Managers',
             secRegistry: 'Managers registry',
@@ -1440,6 +1451,8 @@
             helpExpB: '„Für das Waze-Formular kopieren“ legt ein WKT in die Zwischenablage, das gerade so weit vereinfacht ist, dass es unter die Grenze passt: Über 20.000 Zeichen schneidet die E-Mail an die Waze-Prüfer das Polygon ab. Die anderen Formate (WKT, GeoJSON, KML, GPX, CSV, POLY) werden unverändert heruntergeladen oder kopiert.',
             helpSrcT: 'Quellen und Lizenzen',
             helpSrcB: 'Frankreich: IGN, Admin Express COG, Licence Ouverte 2.0 (Etalab), in jedem Export angegeben. WZM zeigt Umrisse zur Verwaltung von Zonen: Es fügt der Waze-Karte nichts hinzu.',
+            helpNetT: 'Was Ihren Browser verlässt',
+            helpNetB: 'Beim Start liest WZM version-min.json auf GitHub (raw.githubusercontent.com, Repository DrSlump34/WME-Zone-Manager): ein reiner Lesezugriff, der nur die Anfrage sendet; ist diese Version zurückgezogen oder ihr Code verändert, startet das Skript nicht und sagt es. Die Umrisse stammen von den oben genannten amtlichen Diensten, abgefragt mit dem Kartenausschnitt oder dem gesuchten Namen bzw. Code. Frankreich: Liegt ein Teil der Zone eines Editors in keinem Département (kleine Insel), wird sein vereinfachter Umriss ohne Benutzernamen an das IGN gesendet (Géoplateforme, Admin Express COG, Licence Ouverte 2.0), um sein Département zu bestimmen. Das Register wird mit Ihrer Sitzung auf Discuss gelesen und geschrieben, die Zonen werden bei Waze gelesen. „Entfernungs-E-Mail in Gmail“ öffnet ein vorausgefülltes Gmail-Schreibfenster (Empfänger, Betreff, Text mit Benutzernamen und Zonen, in der Adresse von mail.google.com übertragen): Nichts wird gesendet, bevor Sie auf Senden klicken. Kein Server des Autors erhält irgendetwas.',
             sbSafe: 'Ändert nie die Karte: WZM zeigt an, setzt zusammen und exportiert.',
             tipFab: 'Zonen-Werkstatt', collapse: 'Einklappen', expand: 'Ausklappen', close: 'Schließen',
             winIntro: 'Bilden Sie eine Zone aus amtlichen Grenzen oder einer Zeichnung und kopieren Sie sie für das Zonenantragsformular oder exportieren Sie sie.',
@@ -1468,6 +1481,7 @@
             fetchFull: n => 'Genaue Umrisse: ' + n + ' Gebiet(e) werden geladen…', errCalc: m => 'Berechnung fehlgeschlagen: ' + m,
             reserved: 'Nur für Editoren der Stufe L6, Local Champs, Global Champs und Country Coordinators.', reservedWhy: n => 'Ihr Profil: ' + n + ', ohne Champ- oder Koordinatorenrolle.',
             reservedNet: 'Ihre Rollen können im Discuss-Forum derzeit nicht gelesen werden.',
+            reservedRank: 'Ihre Stufe konnte in WME noch nicht gelesen werden (Profil nicht geladen): in einigen Sekunden erneut versuchen.',
             tabZones: 'Zonen',
             tabGest: 'Verwalter',
             secRegistry: 'Verwalterregister',
@@ -2072,6 +2086,8 @@
             helpExpB: '«Copiar para el formulario de Waze» pone en el portapapeles un WKT simplificado lo justo para quedar bajo el límite: por encima de 20 000 caracteres, el correo que reciben los aprobadores de Waze corta el polígono. Los demás formatos (WKT, GeoJSON, KML, GPX, CSV, POLY) se descargan o copian tal cual.',
             helpSrcT: 'Fuentes y licencias',
             helpSrcB: 'Francia: IGN, Admin Express COG, Licence Ouverte 2.0 (Etalab), indicada en cada exportación. WZM muestra contornos para gestionar zonas: no añade nada al mapa de Waze.',
+            helpNetT: 'Lo que sale del navegador',
+            helpNetB: 'Al iniciar, WZM lee version-min.json en GitHub (raw.githubusercontent.com, repositorio DrSlump34/WME-Zone-Manager): una simple lectura que solo envía la petición; si esta versión está retirada o su código modificado, el script no se inicia y lo indica. Los contornos proceden de los servicios oficiales citados arriba, consultados con la extensión del mapa o con el nombre o código buscado. Francia: cuando una parte de la zona de un editor no cae en ningún departamento (isla pequeña), su contorno simplificado se envía al IGN (Géoplateforme, Admin Express COG, Licence Ouverte 2.0), sin nombre de usuario, para conocer su departamento. El registro se lee y se escribe en Discuss, y las zonas se leen en Waze, con su sesión. «Correo de retirada en Gmail» abre una ventana de redacción de Gmail rellenada (destinatario, asunto, texto con usuarios y zonas, pasados en la dirección de mail.google.com): no se envía nada hasta que pulse Enviar. Ningún servidor del autor recibe nada.',
             sbSafe: 'Nunca modifica el mapa: WZM muestra, compone y exporta.',
             tipFab: 'Taller de zonas', collapse: 'Plegar', expand: 'Desplegar', close: 'Cerrar',
             winIntro: 'Componga una zona a partir de los límites oficiales o de un dibujo y cópiela para el formulario de solicitud de zona, o expórtela.',
@@ -2100,6 +2116,7 @@
             fetchFull: n => 'Contornos precisos: descargando ' + n + ' entidad(es)…', errCalc: m => 'Cálculo imposible: ' + m,
             reserved: 'Reservado a los editores L6, Local Champs, Global Champs y Country Coordinators.', reservedWhy: n => 'Su perfil: ' + n + ', sin rol de Champ ni de coordinador.',
             reservedNet: 'No se pueden leer sus roles en el foro Discuss por ahora.',
+            reservedRank: 'Todavía no se pudo leer su nivel en WME (perfil sin cargar): reintente en unos segundos.',
             tabZones: 'Zonas',
             tabGest: 'Gestores',
             secRegistry: 'Registro de gestores',
@@ -2704,6 +2721,8 @@
             helpExpB: '«Copia per il modulo Waze» mette negli appunti un WKT semplificato quanto basta per stare sotto il limite: oltre 20.000 caratteri, l’e-mail ricevuta dagli approvatori di Waze taglia il poligono. Gli altri formati (WKT, GeoJSON, KML, GPX, CSV, POLY) si scaricano o si copiano così come sono.',
             helpSrcT: 'Fonti e licenze',
             helpSrcB: 'Francia: IGN, Admin Express COG, Licence Ouverte 2.0 (Etalab), riportata in ogni esportazione. WZM mostra contorni per gestire zone: non aggiunge nulla alla mappa di Waze.',
+            helpNetT: 'Cosa esce dal browser',
+            helpNetB: 'All’avvio, WZM legge version-min.json su GitHub (raw.githubusercontent.com, repository DrSlump34/WME-Zone-Manager): una semplice lettura che invia solo la richiesta; se questa versione è ritirata o il suo codice modificato, lo script non si avvia e lo segnala. I contorni provengono dai servizi ufficiali citati sopra, interrogati con l’estensione della mappa o con il nome o codice cercato. Francia: quando una parte della zona di un editor non ricade in alcun dipartimento (piccola isola), il suo contorno semplificato è inviato all’IGN (Géoplateforme, Admin Express COG, Licence Ouverte 2.0), senza nome utente, per conoscerne il dipartimento. Il registro si legge e si scrive su Discuss, e le zone si leggono su Waze, con la tua sessione. «Email di rimozione in Gmail» apre una finestra di scrittura Gmail precompilata (destinatario, oggetto, testo con nomi utente e zone, passati nell’indirizzo di mail.google.com): non parte nulla finché non fai clic su Invia. Nessun server dell’autore riceve alcunché.',
             sbSafe: 'Non modifica mai la mappa: WZM mostra, compone ed esporta.',
             tipFab: 'Laboratorio delle zone', collapse: 'Comprimi', expand: 'Espandi', close: 'Chiudi',
             winIntro: 'Componi una zona a partire dai confini ufficiali o da un disegno, poi copiala per il modulo di richiesta zona, oppure esportala.',
@@ -2732,6 +2751,7 @@
             fetchFull: n => 'Contorni precisi: download di ' + n + ' ente/i…', errCalc: m => 'Calcolo non riuscito: ' + m,
             reserved: 'Riservato agli editor L6, ai Local Champ, ai Global Champ e ai Country Coordinator.', reservedWhy: n => 'Il tuo profilo: ' + n + ', senza ruolo di Champ né di coordinatore.',
             reservedNet: 'Al momento non è possibile leggere i tuoi ruoli sul forum Discuss.',
+            reservedRank: 'Non è stato ancora possibile leggere il tuo livello in WME (profilo non caricato): riprova tra qualche secondo.',
             tabZones: 'Zone',
             tabGest: 'Gestori',
             secRegistry: 'Registro dei gestori',
@@ -3336,6 +3356,8 @@
             helpExpB: '“Copiar para o formulário do Waze” coloca na área de transferência um WKT simplificado só o necessário para ficar abaixo do limite: acima de 20.000 caracteres, o e-mail recebido pelos aprovadores do Waze corta o polígono. Os outros formatos (WKT, GeoJSON, KML, GPX, CSV, POLY) são baixados ou copiados como estão.',
             helpSrcT: 'Fontes e licenças',
             helpSrcB: 'França: IGN, Admin Express COG, Licence Ouverte 2.0 (Etalab), indicada em cada exportação. O WZM exibe contornos para gerenciar zonas: não adiciona nada ao mapa do Waze.',
+            helpNetT: 'O que sai do navegador',
+            helpNetB: 'Ao iniciar, o WZM lê version-min.json no GitHub (raw.githubusercontent.com, repositório DrSlump34/WME-Zone-Manager): uma simples leitura que só envia a requisição; se esta versão foi retirada ou seu código modificado, o script não inicia e avisa. Os contornos vêm dos serviços oficiais citados acima, consultados com a extensão do mapa ou com o nome ou código buscado. França: quando um pedaço da área de um editor não cai em nenhum departamento (ilha pequena), seu contorno simplificado é enviado ao IGN (Géoplateforme, Admin Express COG, Licence Ouverte 2.0), sem nome de usuário, para saber seu departamento. O registro é lido e gravado no Discuss, e as áreas são lidas no Waze, com a sua sessão. “E-mail de remoção no Gmail” abre uma janela de redação do Gmail preenchida (destinatário, assunto, texto com nomes de usuário e áreas, passados no endereço de mail.google.com): nada é enviado até você clicar em Enviar. Nenhum servidor do autor recebe nada.',
             sbSafe: 'Nunca altera o mapa: o WZM exibe, compõe e exporta.',
             tipFab: 'Oficina de zonas', collapse: 'Recolher', expand: 'Expandir', close: 'Fechar',
             winIntro: 'Monte uma zona a partir dos limites oficiais ou de um desenho e copie-a para o formulário de solicitação de área, ou exporte-a.',
@@ -3364,6 +3386,7 @@
             fetchFull: n => 'Contornos precisos: baixando ' + n + ' entidade(s)…', errCalc: m => 'Falha no cálculo: ' + m,
             reserved: 'Reservado a editores L6, Local Champs, Global Champs e Country Coordinators.', reservedWhy: n => 'Seu perfil: ' + n + ', sem função de Champ nem de coordenador.',
             reservedNet: 'Não é possível ler suas funções no fórum Discuss no momento.',
+            reservedRank: 'Ainda não foi possível ler seu nível no WME (perfil não carregado): tente de novo em alguns segundos.',
             tabZones: 'Zonas',
             tabGest: 'Gestores',
             secRegistry: 'Registro de gestores',
@@ -3968,6 +3991,8 @@
             helpExpB: '«Copiar para o formulário do Waze» coloca na área de transferência um WKT simplificado apenas o necessário para ficar abaixo do limite: acima de 20 000 caracteres, o e-mail recebido pelos aprovadores do Waze corta o polígono. Os outros formatos (WKT, GeoJSON, KML, GPX, CSV, POLY) transferem-se ou copiam-se tal como estão.',
             helpSrcT: 'Fontes e licenças',
             helpSrcB: 'França: IGN, Admin Express COG, Licence Ouverte 2.0 (Etalab), indicada em cada exportação. O WZM apresenta contornos para gerir zonas: não acrescenta nada ao mapa do Waze.',
+            helpNetT: 'O que sai do browser',
+            helpNetB: 'No arranque, o WZM lê version-min.json no GitHub (raw.githubusercontent.com, repositório DrSlump34/WME-Zone-Manager): uma simples leitura que só envia o pedido; se esta versão tiver sido retirada ou o seu código alterado, o script não arranca e indica-o. Os contornos vêm dos serviços oficiais indicados acima, consultados com a extensão do mapa ou com o nome ou código pesquisado. França: quando uma parte da área de um editor não cai em nenhum departamento (ilha pequena), o seu contorno simplificado é enviado ao IGN (Géoplateforme, Admin Express COG, Licence Ouverte 2.0), sem nome de utilizador, para saber o seu departamento. O registo é lido e escrito no Discuss, e as áreas são lidas no Waze, com a sua sessão. «E-mail de remoção no Gmail» abre uma janela de redação do Gmail preenchida (destinatário, assunto, texto com nomes de utilizador e áreas, passados no endereço de mail.google.com): nada é enviado até clicar em Enviar. Nenhum servidor do autor recebe o que quer que seja.',
             sbSafe: 'Nunca altera o mapa: o WZM apresenta, compõe e exporta.',
             tipFab: 'Oficina de zonas', collapse: 'Recolher', expand: 'Expandir', close: 'Fechar',
             winIntro: 'Componha uma zona a partir dos limites oficiais ou de um desenho e copie-a para o formulário de pedido de área, ou exporte-a.',
@@ -3996,6 +4021,7 @@
             fetchFull: n => 'Contornos precisos: a transferir ' + n + ' entidade(s)…', errCalc: m => 'Cálculo impossível: ' + m,
             reserved: 'Reservado a editores L6, Local Champs, Global Champs e Country Coordinators.', reservedWhy: n => 'O seu perfil: ' + n + ', sem função de Champ nem de coordenador.',
             reservedNet: 'De momento não é possível ler as suas funções no fórum Discuss.',
+            reservedRank: 'Ainda não foi possível ler o seu nível no WME (perfil não carregado): tente novamente dentro de alguns segundos.',
             tabZones: 'Zonas',
             tabGest: 'Gestores',
             secRegistry: 'Registo de gestores',
@@ -4600,6 +4626,8 @@
             helpExpB: '„העתקה לטופס של Waze” שם בלוח WKT מפושט רק כמה שצריך כדי להיכנס במגבלה: מעל 20,000 תווים, הדוא״ל שמקבלים המאשרים של Waze חותך את המצולע. שאר התבניות (WKT, GeoJSON, KML, GPX, CSV, POLY) מורדות או מועתקות כמות שהן.',
             helpSrcT: 'מקורות ורישיונות',
             helpSrcB: 'צרפת: IGN, ‏Admin Express COG, ‏Licence Ouverte 2.0 (Etalab), המצוין בכל ייצוא. WZM מציג קווי מתאר לניהול אזורים: הוא אינו מוסיף דבר למפת Waze.',
+            helpNetT: 'מה יוצא מהדפדפן',
+            helpNetB: 'בהפעלה, WZM קורא את version-min.json ב־GitHub (raw.githubusercontent.com, מאגר DrSlump34/WME-Zone-Manager): קריאה פשוטה שאינה שולחת דבר מלבד הבקשה; אם הגרסה הוסרה או שהקוד שלה שונה, הסקריפט אינו מופעל ומודיע על כך. קווי המתאר מגיעים מהשירותים הרשמיים המצוינים למעלה, בשאילתה לפי תחום המפה או לפי השם או הקוד שחיפשתם. צרפת: כאשר חלק מאזור של עורך אינו נופל באף מחוז (אי קטן), קו המתאר המפושט שלו נשלח ל־IGN (Géoplateforme, ‏Admin Express COG, ‏Licence Ouverte 2.0), ללא שם משתמש, כדי לדעת את המחוז שלו. המרשם נקרא ונכתב ב־Discuss, והאזורים נקראים ב־Waze, עם החיבור שלכם. „דוא״ל הסרה ב־Gmail” פותח חלון כתיבה של Gmail ממולא מראש (נמען, נושא, טקסט עם שמות משתמש ואזורים, המועברים בכתובת של mail.google.com): דבר אינו נשלח עד שתלחצו על שליחה. אף שרת של המחבר אינו מקבל דבר.',
             sbSafe: 'אינו משנה את המפה לעולם: WZM מציג, מרכיב ומייצא.',
             tipFab: 'סדנת אזורים', collapse: 'כיווץ', expand: 'הרחבה', close: 'סגירה',
             winIntro: 'יש להרכיב אזור מהגבולות הרשמיים או משרטוט, ואז להעתיק אותו לטופס בקשת האזור או לייצא אותו.',
@@ -4628,6 +4656,7 @@
             fetchFull: n => 'קווי מתאר מדויקים: מוריד ' + n + ' יחידות…', errCalc: m => 'החישוב נכשל: ' + m,
             reserved: 'שמור לעורכים ברמה L6, ל־Local Champs, ל־Global Champs ול־Country Coordinators.', reservedWhy: n => 'הפרופיל שלך: ' + n + ', ללא תפקיד Champ או רכז.',
             reservedNet: 'לא ניתן לקרוא את התפקידים שלכם בפורום Discuss כרגע.',
+            reservedRank: 'עדיין לא ניתן לקרוא את הדרגה שלכם ב־WME (הפרופיל לא נטען): נסו שוב בעוד כמה שניות.',
             tabZones: 'אזורים',
             tabGest: 'מנהלים',
             secRegistry: 'רשם המנהלים',
@@ -7366,12 +7395,18 @@
     // Pays selon WME : celui de la RÉGION du haut (getTopState → countryID), et non getTopCountry, qui peut rester
     // sur le voisin : à Bratislava, zoom 14, WME affichait « Bratislava » mais getTopCountry rendait AU (Autriche)
     // alors que la région Bratislava est en LO (Slovaquie) — mesuré le 04/10/2026 ; WZM se croyait en Autriche.
-    function paysWME() {
+    // Lu par le SDK depuis la 2.42.02 : `W.model` disparaît de WME le 24/11/2026. Asynchrone (mode async du SDK).
+    async function paysWME() {
         try {
-            const m = pw.W.model, s = m.getTopState && m.getTopState(), sa = s && (s.attributes || s);
-            const c = (sa && sa.countryID != null && m.countries.getObjectById(sa.countryID)) || m.getTopCountry();
-            return (c && (c.attributes || c).abbr) || '';
-        } catch (e) { return ''; }
+            const s = await sdk.DataModel.States.getTopState();
+            const id = s && (s.countryId != null ? s.countryId : s.countryID);
+            let c = null;
+            if (id != null) {
+                try { c = await sdk.DataModel.Countries.getById({ countryId: id }); } catch (e) { c = null; /* pays de la région absent du modèle : repli ci-dessous */ }
+            }
+            if (!c) c = await sdk.DataModel.Countries.getTopCountry();
+            return (c && c.abbr) || '';
+        } catch (e) { return ''; /* WME sans données chargées : les frontières intégrées tranchent seules */ }
     }
     function paysDuPoint(l, x, y, z, w) {
         const kmLat = 1 / 111, kmLon = 1 / (111 * Math.max(0.05, Math.cos(y * Math.PI / 180)));
@@ -7393,7 +7428,7 @@
         let c, z;
         try { c = await sdk.Map.getMapCenter(); z = await sdk.Map.getZoomLevel(); } catch (e) { return false; }
         if (!c) return false;
-        const q = paysDuPoint(l, c.lon, c.lat, z, paysWME());
+        const q = paysDuPoint(l, c.lon, c.lat, z, await paysWME());
         if (!q || q === paysVue) return false;
         paysVue = q;
         return true;
@@ -7765,7 +7800,7 @@
                     for (const d of self.D || []) {
                         if (bb[2] < d.bb[0] || bb[0] > d.bb[2] || bb[3] < d.bb[1] || bb[1] > d.bb[3]) continue;
                         let i = null;
-                        try { i = turf.intersect(turf.featureCollection([z, d.f])); } catch (e) { }
+                        try { i = turf.intersect(turf.featureCollection([z, d.f])); } catch (e) { i = null; /* intersection refusée par Turf (géométrie invalide) : ce département ne compte pas pour ce morceau */ }
                         if (i) { const a = turf.area(i); parts[d.code] = { pd: a / d.aire, a }; }
                     }
                     // 5 % du département (et non 20 %) : mesuré le 03/10/2026, le lobe Nord-Isère d’une zone réelle couvre 718 km²
@@ -7850,7 +7885,7 @@
         worker.onerror = ev => { ev.preventDefault && ev.preventDefault(); arreterWorker(ev.message || 'moteur de calcul arrêté'); };
     }
     function arreterWorker(raison) {
-        try { worker && worker.terminate(); } catch (e) { }
+        try { worker && worker.terminate(); } catch (e) { /* worker déjà arrêté */ }
         worker = null;
         for (const a of attentes.values()) { clearTimeout(a.minuteur); a.ko(new Error(raison)); }
         attentes.clear();
@@ -8008,12 +8043,12 @@
         try { opts = Object.assign({}, OPTS_DEFAUT, JSON.parse(localStorage.getItem(LS_OPT) || '{}')); }
         catch (e) { opts = Object.assign({}, OPTS_DEFAUT); }
     }
-    const ecrireOpts = () => { try { localStorage.setItem(LS_OPT, JSON.stringify(opts)); } catch (e) { } };
+    const ecrireOpts = () => { try { localStorage.setItem(LS_OPT, JSON.stringify(opts)); } catch (e) { LOG('réglages non enregistrés : ' + e.message); } };
     function lireSelection() {
         try { selection = JSON.parse(localStorage.getItem(LS_SEL) || '[]'); } catch (e) { selection = []; }
         nbTraces = selection.filter(s => s.trace).length;
     }
-    const ecrireSelection = () => { try { localStorage.setItem(LS_SEL, JSON.stringify(selection)); } catch (e) { } };
+    const ecrireSelection = () => { try { localStorage.setItem(LS_SEL, JSON.stringify(selection)); } catch (e) { LOG('sélection non enregistrée : ' + e.message); } };
     const estChoisi = id => selection.some(s => s.id === id);
     const ouvert = () => !!(ov && ov.classList.contains('open'));
 
@@ -8077,12 +8112,20 @@
             styleRules: [{ style: { fillColor: '#ffeb3b', fillOpacity: 0.28, strokeColor: '#fdd835', strokeWidth: 5, strokeOpacity: 1, pointerEvents: 'none',
                 label: '${lbl}', fontColor: '#5d4037', fontSize: '13px', fontWeight: 'bold', labelOutlineColor: '#fff59d', labelOutlineWidth: 4 } }],
         });
-        for (const n of [L_ENT, L_SEL, L_RES, L_GEST, L_FOCUS]) { try { pw.W.map.setLayerIndex(pw.W.map.getLayersByName(n)[0], 9999); } catch (e) { } }
+        // Au-dessus des calques de WME (routes, segments, lieux, fermetures), par le SDK comme WDA et WCT : `W.map`
+        // disparaît le 24/11/2026. Un z-index refusé laisse les calques à leur place par défaut (journalisé).
+        try {
+            let z = 0;
+            for (const n of ['roads', 'segments', 'venues', 'closures']) {
+                try { z = Math.max(z, Number(await sdk.Map.getLayerZIndex({ layerName: n })) || 0); } catch (e) { /* calque de WME absent : on garde le plus haut trouvé */ }
+            }
+            for (const [i, n] of [L_ENT, L_SEL, L_RES, L_GEST, L_FOCUS].entries()) await sdk.Map.setLayerZIndex({ layerName: n, zIndex: (z || 6000) + 100 + i });
+        } catch (e) { LOG('ordre des calques : ' + e.message); }
         calquesOk = true;
         await appliquerVisibilite();
     }
     async function appliquerVisibilite() {
-        for (const n of [L_ENT, L_SEL, L_RES, L_GEST, L_FOCUS]) { try { await sdk.Map.setLayerVisibility({ layerName: n, visibility: !!opts.calque }); } catch (e) { } }
+        for (const n of [L_ENT, L_SEL, L_RES, L_GEST, L_FOCUS]) { try { await sdk.Map.setLayerVisibility({ layerName: n, visibility: !!opts.calque }); } catch (e) { LOG('calque ' + n + ' : ' + e.message); } }
     }
     // addFeaturesToLayer refuse les Multi* (mesuré) : chaque morceau devient un Polygon ; le nom ne va
     // que sur le plus grand.
@@ -8467,7 +8510,7 @@
         const gen = ++genSurvol;
         if (!modeCarte() || !surLaCarte(ev.clientX, ev.clientY)) { cacherFiche(); return; }
         let ll = null;
-        try { ll = await sdk.Map.getLonLatFromPixel({ x: ev.clientX, y: ev.clientY }); } catch (e) { }
+        try { ll = await sdk.Map.getLonLatFromPixel({ x: ev.clientX, y: ev.clientY }); } catch (e) { ll = null; /* pointeur hors de la carte : pas de point */ }
         // Entre-temps, le pointeur a pu quitter la carte (mouseleave incrémente la génération).
         if (gen !== genSurvol) return;
         const e = ll && entiteSous(ll);
@@ -8498,11 +8541,11 @@
             if (!bas || ev.button !== 0 || Math.hypot(ev.clientX - bas[0], ev.clientY - bas[1]) > 4 || (!modeCarte() && !modeQuiActif())) return;
             bas = null;
             let ll = null;
-            try { ll = await sdk.Map.getLonLatFromPixel({ x: ev.clientX, y: ev.clientY }); } catch (e) { }
+            try { ll = await sdk.Map.getLonLatFromPixel({ x: ev.clientX, y: ev.clientY }); } catch (e) { ll = null; /* pointeur hors de la carte : pas de point */ }
             if (modeQuiActif()) {
                 if (!ll) return;
                 quiIci = quiGereIci(ll); quiSurvol = ''; ouvertEd = quiOuvert = ''; rendreGest(); dessinerGest();
-                setTimeout(async () => { try { await sdk.Editing.clearSelection(); } catch (x) { } }, 60);
+                setTimeout(async () => { try { await sdk.Editing.clearSelection(); } catch (x) { /* rien de sélectionné à relâcher */ } }, 60);
                 return;
             }
             const e = ll && entiteSous(ll);
@@ -8510,9 +8553,9 @@
             basculer(e);
             surSurvol(ev).catch(() => { });
             // Le même clic a pu sélectionner un objet de WME sous le pointeur : on le relâche.
-            setTimeout(async () => { try { await sdk.Editing.clearSelection(); } catch (x) { } }, 60);
+            setTimeout(async () => { try { await sdk.Editing.clearSelection(); } catch (x) { /* rien de sélectionné à relâcher */ } }, 60);
         });
-        try { sdk.Events.on({ eventName: 'wme-map-move', eventHandler: cacherFiche }); } catch (e) { }
+        try { sdk.Events.on({ eventName: 'wme-map-move', eventHandler: cacherFiche }); } catch (e) { LOG('événement carte : ' + e.message); }
     }
 
     async function tracer() {
@@ -8585,9 +8628,14 @@
     // moins la fenêtre de WZM (du côté où elle laisse le moins de place), la colonne des boutons de carte et le pied de
     // carte. Mesuré dans WME : la carte (OpenLayers) commence déjà après le panneau latéral. Garde-fou : si les
     // retranchements ne laissent presque rien, la carte entière.
-    function zoneLibre() { try { return zoneLibre0(); } catch (e) { return null; } }
-    function zoneLibre0() {
-        const carte = (pw.W && pw.W.map && pw.W.map.getOLMap && pw.W.map.getOLMap().div) || document.querySelector('#map');
+    // La carte se lit par le SDK (getMapViewportElement, comme WBC, WJN, WCT) : `W.map` disparaît le 24/11/2026.
+    async function zoneLibre() {
+        let vue = null;
+        try { vue = await sdk.Map.getMapViewportElement(); } catch (e) { vue = null; /* méthode absente : repli sur le DOM */ }
+        try { return zoneLibre0(vue); } catch (e) { return null; /* page sans carte (banc) : centrage sur la carte entière */ }
+    }
+    function zoneLibre0(vue) {
+        const carte = vue || document.querySelector('#WazeMap') || document.querySelector('#map');
         if (!carte) return null;
         const rc = carte.getBoundingClientRect();
         let g = rc.left, d = rc.right, h = rc.top, bas = rc.bottom;
@@ -8608,7 +8656,7 @@
     const latDeY = y => (2 * Math.atan(Math.exp(y * Math.PI / 180)) - Math.PI / 2) * 180 / Math.PI;
     async function centrer(g) {
         const [a, b, c, d] = emprise(g);
-        const z = zoneLibre();
+        const z = await zoneLibre();
         const larg = z ? z.d - z.g : 800, haut = z ? z.b - z.h : 600;
         const y0 = mercY(b), y1 = mercY(d), marge = 1.12;
         const zLon = Math.log2(larg * 360 / (256 * Math.max(c - a, 1e-6) * marge));
@@ -8907,7 +8955,7 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #wzm-sid
         }
         nv.value = opts.niveau || '';
     }
-    const AIDES = [['sel', '&#x1F9E9;', 'helpSelT', 'helpSelB'], ['exp', '&#x1F4CB;', 'helpExpT', 'helpExpB'], ['src', '&#x1F4DC;', 'helpSrcT', 'helpSrcB']];
+    const AIDES = [['sel', '&#x1F9E9;', 'helpSelT', 'helpSelB'], ['exp', '&#x1F4CB;', 'helpExpT', 'helpExpB'], ['src', '&#x1F4DC;', 'helpSrcT', 'helpSrcB'], ['net', '&#x1F310;', 'helpNetT', 'helpNetB']];
     const ouverts = new Set();
     const fleche = () => isRTL() ? '&#x25C0;' : '&#x25B6;';
 
@@ -9647,7 +9695,7 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
             // Migration déjà faite : l'ancienne clé ne peut revenir que d'un onglet WME resté ouvert sur une version
             // d'avant la 2.07.02 (vu le 04/10/2026 : registre FR réécrit à 13 h 04 sous l'ancienne clé). Le registre est
             // sur Discuss et la copie du pays est à part : on l'efface, sans rien lire dedans.
-            try { if (localStorage.getItem(LS_REG) != null) { localStorage.removeItem(LS_REG); LOG('ancienne copie locale du registre effacée (onglet d’une version antérieure ?)'); } } catch (e) { }
+            try { if (localStorage.getItem(LS_REG) != null) { localStorage.removeItem(LS_REG); LOG('ancienne copie locale du registre effacée (onglet d’une version antérieure ?)'); } } catch (e) { /* stockage local inaccessible : rien à effacer */ }
             return;
         }
         opts.registres = {};
@@ -9758,8 +9806,8 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
         try {
             const x = paysReg ? JSON.parse(localStorage.getItem(cleReg(paysReg)) || 'null') : null;
             if (x && x.reg && Array.isArray(x.reg.editeurs)) { registre = normaliserRegistre(x.reg); regMeta = Object.assign(regMeta, x.meta || {}); }
-        } catch (e) { }
-        try { localStorage.removeItem(LS_VIVANT); } catch (e) { }   // ancien emplacement (2.00.00), saturé
+        } catch (e) { LOG('copie locale du registre illisible : ' + e.message); }
+        try { localStorage.removeItem(LS_VIVANT); } catch (e) { /* stockage local inaccessible : rien à effacer */ }   // ancien emplacement (2.00.00), saturé
         lireVivant();
     }
     // Deux onglets WME partagent la copie locale. Si l'autre onglet l'a réécrite : sans changement de notre côté, on
@@ -9769,7 +9817,7 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
             if (!paysReg || ev.key !== cleReg(paysReg)) return;
             if (!regMeta.sale) { lireRegLocal(); rendreGest(); } else msgGest(t('regOtherTab'));
         });
-    } catch (e) { }
+    } catch (e) { LOG('suivi des autres onglets indisponible : ' + e.message); }
     const ecrireRegLocal = () => { if (!paysReg) return; try { localStorage.setItem(cleReg(paysReg), JSON.stringify({ reg: registre, meta: regMeta })); } catch (e) { LOG('registre local : ' + e.message); } };
     // Les zones relues pèsent plus que le stockage local n'en tient (~5 Mo : « exceeded the quota » pour 148 éditeurs,
     // mesuré le 03/10/2026) : elles vont dans IndexedDB, base du navigateur prévue pour ça.
@@ -9943,9 +9991,11 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
         } catch (e) { msgGest(t('regErr', errTxt(e.message))); }
         rendreGest();
     }
+    // Pseudo de l'éditeur pour le journal du registre : le SDK seul (`W.loginManager` disparaît le 24/11/2026).
+    // Profil pas encore chargé : « ? » dans le journal ; l'enregistrement n'en dépend pas.
     async function nomUtilisateur() {
-        try { const u = await sdk.State.getUserInfo(); if (u && u.userName) return u.userName; } catch (e) { }
-        try { return pw.W.loginManager.user.attributes.userName || pw.W.loginManager.user.userName || '?'; } catch (e) { return '?'; }
+        try { const u = await sdk.State.getUserInfo(); if (u && u.userName) return u.userName; } catch (e) { LOG('pseudo : ' + e.message); }
+        return '?';
     }
 
     // ---------- Fichier : importer, exporter ----------
@@ -10004,7 +10054,7 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
         let jours = null;
         for (let i = a.length - 1; i >= 0; i--) if (a[i]) { jours = a.length - 1 - i; break; }
         if (jours === null && pr.userID) {
-            try { const tr = await wazeJSON('Transactions?userID=' + pr.userID); const t0 = (tr.transactions || [])[0]; if (t0 && typeof t0.daysSince === 'number') jours = t0.daysSince; } catch (e) { }
+            try { const tr = await wazeJSON('Transactions?userID=' + pr.userID); const t0 = (tr.transactions || [])[0]; if (t0 && typeof t0.daysSince === 'number') jours = t0.daysSince; } catch (e) { LOG('dernière édition illisible : ' + e.message); }
         }
         if (jours === null) return pr.edits ? '' : 'jamais';
         const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - jours);
@@ -10489,8 +10539,9 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
             let mailles = [];
             try { mailles = f && f.mailles ? maillesPourTypes(await f.mailles()) : []; } catch (e) { mailles = []; }
             const ctx = { pays: { type: 'MultiPolygon', coordinates: parties.flatMap(pa => polysG(pa.g)) }, mailles };
-            const base = pw.W && pw.W.Config && pw.W.Config.paths && pw.W.Config.paths.features;
-            if (!base) throw new Error('WME');
+            // Chemin de l'API de WME, le même que pour les seuils par niveau (chargerSeuils) : `W.Config.paths.features`
+            // disparaît le 24/11/2026 et le SDK n'expose pas ce chemin (demande faite à Waze le 04/10/2026).
+            const base = '/' + SERVEUR() + '/app/Features';
             const lire = b => pw.fetch(base + '?bbox=' + b.join(',') + '&language=en&managedAreas=true', { credentials: 'same-origin' }).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
             const res = await recenserPays({ parties, lire, arret: () => !recensement || recensement.arret || paysReg !== pays,
                 avance: (a, b) => { if (recensement) { recensement.fait = a; recensement.total = b; majRecensement(); } } });
@@ -10740,8 +10791,8 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
         try {
             // Une petite emprise DANS le pays suffit : le centre de la carte, sinon un sommet de la 1re maille du pays.
             const pts = [];
-            try { const c = await sdk.Map.getMapCenter(); if (c) pts.push([c.lon, c.lat]); } catch (e) { }
-            try { const m = await fournisseurDe(iso).mailles(); let x = m[0] && m[0].geom && m[0].geom.coordinates; while (Array.isArray(x) && Array.isArray(x[0])) x = x[0]; if (x) pts.push(x); } catch (e) { }
+            try { const c = await sdk.Map.getMapCenter(); if (c) pts.push([c.lon, c.lat]); } catch (e) { /* centre illisible : le sommet de la maille suit */ }
+            try { const m = await fournisseurDe(iso).mailles(); let x = m[0] && m[0].geom && m[0].geom.coordinates; while (Array.isArray(x) && Array.isArray(x[0])) x = x[0]; if (x) pts.push(x); } catch (e) { /* pays sans maille : le centre seul */ }
             let pays = null;
             for (const [lon, lat] of pts) {
                 const r = await pw.fetch('/' + SERVEUR() + '/app/Features?bbox=' + [lon - 0.01, lat - 0.01, lon + 0.01, lat + 0.01].map(n => n.toFixed(5)).join(',') + '&language=en', { credentials: 'same-origin' });
@@ -10904,7 +10955,7 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
         brancherGest(p);
         brancherAssistant(p);
         majProgres();
-        if (focus) { const f = p.querySelector(focus); if (f) { f.focus(); if (f.setSelectionRange && f.value && f.type !== 'email') try { f.setSelectionRange(f.value.length, f.value.length); } catch (e) { } } }
+        if (focus) { const f = p.querySelector(focus); if (f) { f.focus(); if (f.setSelectionRange && f.value && f.type !== 'email') try { f.setSelectionRange(f.value.length, f.value.length); } catch (e) { /* champ sans curseur de texte */ } } }
     }
     function brancherGest(p) {
         const q = s => p.querySelector(s);
@@ -11172,12 +11223,10 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
     }
 
     // =====================================================================
-    //  HABILITATION — demande de l'auteur (03/10/2026) : WZM est réservé aux éditeurs L6, aux Local Champs,
-    //  aux Global Champs et aux Country Coordinators (et au Staff), de TOUS les pays.
-    //  Même construction que le verrou de WNA : le rang est lu sur DEUX sources (SDK et loginManager) et
-    //  on retient le plus bas ; les rôles de Champ et de coordinateur n'existent QUE dans les groupes du
-    //  forum Discuss (`*-local-champ`, `*-global-champ`, `editors-coordinator` — mesuré le 03/10/2026),
-    //  servi par le même site que WME et lu avec la session de l'éditeur. Les Emeritus n'en sont plus.
+    //  HABILITATION — règle d'accès décidée par l'auteur (03/10/2026, révisée le 11/10/2026), la même dans tous
+    //  les pays. Le rang vient du SDK (`W.loginManager`, seconde source jusqu'à la 2.42.01,
+    //  disparaît de WME le 24/11/2026) ; les rôles de communauté n'existent que dans les groupes du forum Discuss,
+    //  servi par le même site que WME et lu avec la session de l'éditeur (mesuré le 03/10/2026).
     //  Ne pas modifier sans accord de l'auteur du script.
     // =====================================================================
     const _wx = t => { let x = 0x811c9dc5;
@@ -11186,23 +11235,26 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
     const _wz = [0x853f760, 0x851b8c9, 0x3e2070ff, 0x4631c6b8, 0x56299123];
     const _wq = 0x2e3a68cd;
     const _wv = () => (_wz.reduce((a, b) => (a ^ b) >>> 0, 0) >>> 0) === _wq;
-    // Les jetons d'un profil : rang (le plus bas des deux sources), Staff, et rôles lus dans Discuss.
+    // Les jetons d'un profil : rang, statut et rôles lus dans Discuss.
+    // ⚠️ Au démarrage, WME peut ne pas avoir chargé le profil : getUserInfo() rend alors un profil sans rang (mesuré le
+    // 11/10/2026 sur le pseudo, et dans WDA 0.09.00 sur le rang). `W.loginManager` masquait ce délai ; sans lui, on
+    // attend le rang jusqu'à 10 s. Un rang resté illisible ne vaut pas refus certain (voir habilitation()).
+    // Statut : lu s'il est exposé par le SDK (`isStaff`, non vérifié dans WME au 01/11/2026) ; sinon, un compte du
+    // Staff passe par son rang ou ses rôles, comme tout autre compte.
     async function _wp() {
-        const rangs = [];
-        let nom = '', staff = false;
-        try { const u = await sdk.State.getUserInfo(); if (u) { if (typeof u.rank === 'number') rangs.push(u.rank); nom = u.userName || ''; } } catch (e) { }
-        try {
-            const a = pw.W.loginManager.user.attributes || pw.W.loginManager.user;
-            if (typeof a.rank === 'number') rangs.push(a.rank);
-            staff = !!a.isStaff; nom = nom || a.userName || '';
-        } catch (e) { }
-        const rang = rangs.length ? Math.min(...rangs) : -1;
+        let rang = -1, staff = false;
+        for (let i = 0; i < 20; i++) {
+            let u = null;
+            try { u = await sdk.State.getUserInfo(); } catch (e) { u = null; /* SDK pas encore prêt : on réessaie */ }
+            if (u) { staff = u.isStaff === true; if (typeof u.rank === 'number') { rang = u.rank; break; } }
+            await new Promise(r => setTimeout(r, 500));
+        }
         const jetons = [];
         if (rang >= 0) jetons.push('r' + rang);
         if (staff) jetons.push('s1');
         let forum = 'non lu';
-        // Le rang suffit (L6) ou Staff : pas besoin du forum. Avant, WZM attendait Discuss dans tous les cas, et un
-        // forum muet ne faisait apparaître NI l'outil NI le refus (audit du 03/10/2026).
+        // Un jeton de rang ou de statut peut suffire : pas besoin du forum. Avant, WZM attendait Discuss dans tous les
+        // cas, et un forum muet ne faisait apparaître NI l'outil NI le refus (audit du 03/10/2026).
         if (jetons.some(j => _wz.indexOf(_wx(j)) >= 0)) return { rang, jetons, forum: 'inutile' };
         // Les groupes se lisent sur la session Discuss (pas sur /u/<pseudo> : un pseudo Discuss différent du pseudo
         // WME donnait un 404 pris pour une panne). Délai maximal : 8 s.
@@ -11225,13 +11277,15 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
     async function habilitation() {
         const p = await _wp();
         const ok = _wv() && p.jetons.some(j => _wz.indexOf(_wx(j)) >= 0);
-        return { ok, niveau: p.rang >= 0 ? 'L' + (p.rang + 1) : '?', forum: p.forum };
+        // Rang illisible (profil pas encore chargé) : le refus n'est pas certain ; rien n'est effacé et « Réessayer » reste.
+        const forum = !ok && p.rang < 0 && p.forum === 'lu' ? 'rang' : p.forum;
+        return { ok, niveau: p.rang >= 0 ? 'L' + (p.rang + 1) : '?', forum };
     }
     function buildPaneRefus(h) {
         return `<div id="wzm-sidebar" dir="${isRTL() ? 'rtl' : 'ltr'}">
   <h2>${icone(18)}${SCRIPT_NAME} <span class="wzm-ver">v${esc(VERSION)}</span></h2>
   <p class="wzm-hint">&#x1F512; ${esc(t('reserved'))}</p>
-  <p class="wzm-hint">${esc(h.forum === 'lu' ? t('reservedWhy', h.niveau) : h.forum === 'deconnecte' ? t('reservedNoForum') : t('reservedNet'))}</p>
+  <p class="wzm-hint">${esc(h.forum === 'lu' ? t('reservedWhy', h.niveau) : h.forum === 'deconnecte' ? t('reservedNoForum') : h.forum === 'rang' ? t('reservedRank') : t('reservedNet'))}</p>
   ${h.forum === 'lu' ? '' : '<p><button type="button" class="wzm-btn" id="wzm-reessayer">' + esc(t('retry')) + '</button></p>'}
   <p class="wzm-foot">&#x1F512; ${esc(t('sbSafe'))}</p>
 </div>`;
@@ -11241,17 +11295,9 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
     //  INIT
     // =====================================================================
     // ─── VERSION MINIMALE ET INTÉGRITÉ (consignes de l'auteur, 11/10/2026) ───────────────────────
-    // Au démarrage, le script lit version-min.json à la racine de son dépôt GitHub. Il NE DÉMARRE PAS :
-    //  - si sa version est plus ancienne que `min` (version retirée après une correction) ;
-    //  - si son code ne correspond pas à l'empreinte publiée pour sa version (`empreintes`) — copie
-    //    modifiée ou abîmée. L'empreinte est un SHA-256 du code, sans les lignes @downloadURL et
-    //    @updateURL que GreasyFork réécrit ;
-    //  - si le gestionnaire de scripts ne lui donne pas son code (Tampermonkey requis : choix de l'auteur) ;
-    //  - si sa version n'est pas publiée (absente de `empreintes`) — sauf pour l'auteur, qui essaie ses
-    //    versions avant de les publier.
-    // Fichier injoignable ou illisible : le script démarre (une panne de GitHub ne doit pas paralyser
-    // les éditeurs). ⚠️ Tout cela tourne dans le navigateur : il arrête la copie périmée ou bricolée,
-    // pas celui qui retire ces lignes ; la vraie barrière reste côté Waze.
+    // Au démarrage, le script lit version-min.json dans son dépôt GitHub et ne démarre pas si sa version
+    // est retirée (plus ancienne que `min`) ou si son code ne correspond pas à la version publiée.
+    // Fichier injoignable : le script démarre (une panne de GitHub ne doit pas paralyser les éditeurs).
     const _VM_URL = 'https://raw.githubusercontent.com/DrSlump34/WME-Zone-Manager/main/version-min.json';
     const _VM_MAJ = 'https://greasyfork.org/scripts/598725';
     const _vmCmp = (a, b) => {
@@ -11268,15 +11314,12 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
         } catch (e) { res(null); }
     });
     const _vmHx = t => { let x = 0x811c9dc5; for (let i = 0; i < t.length; i++) { x ^= t.charCodeAt(i); x = Math.imul(x, 0x01000193) >>> 0; } return x >>> 0; };
-    // L'auteur essaie ses versions avant de les publier. ⚠️ Le contrôle tourne au DÉBUT du démarrage, souvent
-    // AVANT que WME ait chargé le profil : getUserInfo() rend alors un pseudo vide (mesuré le 11/10/2026 —
-    // une version non publiée bloquée chez l'auteur). On attend donc le pseudo jusqu'à 10 s, puis on essaie
-    // la session Discuss (même site, mêmes cookies).
+    // ⚠️ Au démarrage, getUserInfo() rend souvent un pseudo vide (profil pas chargé) : attente jusqu'à 10 s, puis session Discuss.
     const _vmAuteur = async () => {
         const estAuteur = n => !!n && _vmHx(String(n).toLowerCase()) === 0xc0bef069;
         try {
             const w = (typeof unsafeWindow !== 'undefined' && unsafeWindow.getWmeSdk) ? unsafeWindow : window;
-            const sdkVm = w.getWmeSdk({ scriptId: 'wme-zone-manager-vm', scriptName: String(SCRIPT_NAME) + ' (version)' });
+            const sdkVm = w.getWmeSdk({ scriptId: 'wme-zone-manager-vm', scriptName: String(SCRIPT_NAME) + ' (version)', mode: 'async' });
             for (let i = 0; i < 20; i++) {
                 let u = null;
                 try { u = await sdkVm.State.getUserInfo(); } catch (e) { u = null; }
@@ -11297,16 +11340,14 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
         return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
     };
     // Rend null (démarrer) ou le motif du refus : 'retiree', 'modifiee', 'source', 'inconnue'.
-    // L'empreinte calculée est écrite dans la console : c'est le contrôle de l'auteur au moment de publier.
     const _vmVerdict = async () => {
-        // Le texte de l'enveloppe du script, tel que le navigateur l'a chargé (indépendant du gestionnaire).
         const src = (() => { try { return _wmeIntegre.toString(); } catch (e) { return ''; } })();
         let h = '';
         if (typeof src === 'string' && src.length) {
             try { h = await _vmEmpreinte(src); console.info('[' + String(SCRIPT_NAME) + ' v' + String(VERSION) + '] empreinte ' + h); } catch (e) { h = ''; }
         }
-        // Lisible depuis la page (les journaux d'un script Tampermonkey n'y arrivent pas) : l'empreinte, ou 'sans-source'.
-        try { document.documentElement.setAttribute('data-vm-' + _vmHx(_VM_URL).toString(36), h || 'sans-source'); } catch (e) { }
+        // Lisible depuis la page : les journaux d'un script Tampermonkey n'y arrivent pas.
+        try { document.documentElement.setAttribute('data-vm-' + _vmHx(_VM_URL).toString(36), h || 'sans-source'); } catch (e) { /* attribut refusé : l'empreinte reste dans la console */ }
         const j = await _vmJson();
         if (!j || typeof j !== 'object') return null;
         const v = String(VERSION), num = /^\d+(\.\d+)*$/;
@@ -11405,8 +11446,8 @@ html:is([data-wme-studio-theme="dark"],[data-wme-studio-theme="black"]) #dsx-pan
     function refuser(h) {
         LOG('v' + VERSION + ' — réservé (' + h.niveau + ', forum ' + h.forum + ')');
         if (h.forum === 'lu') {
-            try { Object.keys(localStorage).filter(k => k === LS_REG || k.startsWith(LS_REG + '.')).forEach(k => localStorage.removeItem(k)); } catch (e) { }
-            try { indexedDB.deleteDatabase('wzm'); } catch (e) { }
+            try { Object.keys(localStorage).filter(k => k === LS_REG || k.startsWith(LS_REG + '.')).forEach(k => localStorage.removeItem(k)); } catch (e) { LOG('copie locale du registre non effacée : ' + e.message); }
+            try { indexedDB.deleteDatabase('wzm'); } catch (e) { LOG('cache des zones non effacé : ' + e.message); }
             registre = null;
         }
         if (!paneEl) return;
